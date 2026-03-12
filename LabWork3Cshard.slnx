@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LabWork3CPP/LabWork3CPP.vcxproj" Id="def8694b-4385-4e98-8532-58864831be7c" />
+  <Project Path="LabWork3Cshard/LabWork3Cshard.csproj" />
+</Solution>
